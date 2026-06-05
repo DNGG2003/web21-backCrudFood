@@ -18,7 +18,7 @@ export default class Server {
   middlewares() {
     this.app.use(cors()); //Permite conexiones remotas cuando lo tengamos en produccion
     this.app.use(express.json()); //permite interpretar los datos que lleguen en la solicitud en formato json
-    this.app.use(morgan("Dev")); //Nos ofrece datos extra en la terminal (parametro string)
+    this.app.use(morgan("dev")); //Nos ofrece datos extra en la terminal (parametro string)
 
     const __dirname = dirname(fileURLToPath(import.meta.url));
     console.log(__dirname);
