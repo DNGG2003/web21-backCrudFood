@@ -5,6 +5,7 @@ import cors from "cors";
 //MODULOS NATIVOS DE NODE
 import { dirname } from "path";
 import { fileURLToPath } from "url";
+import "./dbconfig.js";
 
 export default class Server {
   constructor() {
