@@ -1,6 +1,6 @@
 //Este es el modelo de producto
-
-const { Schema } = require("mongoose");
+import mongoose from "mongoose";
+const { Schema } = mongoose;
 
 const productoSchema = new Schema(
   {
