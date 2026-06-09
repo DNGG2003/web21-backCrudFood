@@ -12,7 +12,7 @@ export default class Server {
     this.app = express(); //Invocamos a express y lo guardamos en app(con el objeto this)
     this.port = process.env.PORT || 3001; //Por si no funciona el puerto definido en el archivo .env, lo va a ejecutar en el puerto 3001
 
-    //*MIDDLEWARES
+    //*MIDDLEWARES => Funcionalidades intermedias
     this.middlewares(); //Ejecutamos el moetodo middlewares
   }
 
