@@ -15,7 +15,7 @@ router.route("/test").get(prueba);
 
 router
   .route("/")
-  .post([validacionProducto], crearProducto)
+  .post([validacionProducto], crearProducto) //Primero lo valida al producto y despues lo crea
   .get(listarProductos);
 
 router

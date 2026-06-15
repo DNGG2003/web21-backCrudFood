@@ -16,7 +16,7 @@ export default class Server {
     this.middlewares(); //Ejecutamos el moetodo middlewares
   }
 
-  middlewares() {
+  middlewares() { //*Son funcionalidades intermedias entre la peticion y la respuesta
     this.app.use(cors()); //Permite conexiones remotas cuando lo tengamos en produccion
     this.app.use(express.json()); //permite interpretar los datos que lleguen en la solicitud en formato json
     this.app.use(morgan("dev")); //Nos ofrece datos extra en la terminal (parametro string)

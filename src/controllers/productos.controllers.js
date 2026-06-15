@@ -1,3 +1,5 @@
+//En este archivo estamos haciendo todas las peticiones
+
 import Producto from "../models/producto.js";
 
 export const prueba = (req, res) => {
@@ -36,7 +38,7 @@ export const obtenerProducto = async (req, res) => {
   try {
     console.log(req.params.id);
     const productoBuscado = await Producto.findById(req.params.id);
-    if (productoBuscado) {
+    if (!productoBuscado) {
       //404 not found
       return res.status(404).json({ mensaje: "No se encontro el producto" });
     }

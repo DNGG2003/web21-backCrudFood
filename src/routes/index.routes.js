@@ -1,8 +1,8 @@
 import { Router } from "express";
-import productosRoute from "./productos.routes.js";
+import productosRoutes from "./productos.routes.js";
 
 const router = Router();
 
-router.use("/productos", productosRoute);
+router.use("/productos", productosRoutes);
 
 export default router;

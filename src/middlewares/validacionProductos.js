@@ -1,11 +1,12 @@
 import { body } from "express-validator";
+import resultadoValidacion from "./resultadoValidacion.js";
 import Producto from "../models/producto.js";
 
 const validacionProducto = [
   //Invocamos al body(chequeamos que hay en el body de la solicitud)
   body("nombreProducto")
     //Metodos de express-validator
-    .notEmpty()
+    .notEmpty() //Sirve para que no nos llegue un mensaje vacio
     .withMessage("El nombre es un dato obligatorio")
     .isLength({ min: 2, max: 100 })
     .withMessage("El nombre del producto debe tener entre dos y 100 caracteres")
